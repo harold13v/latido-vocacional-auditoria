@@ -1,0 +1,2 @@
+group,candidate_approvals,sck_nonempty,high_match,medium_match,unmatchable,period,reason
+LV principal after test-pattern filter,61,1,0,0,61,2026-10-14..2026-11-25,checkout_click JSONL has no SCK/ad ID; no forced time-only match

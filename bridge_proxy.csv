@@ -1,0 +1,7 @@
+factor,peak_2026_10_29_to_11_04,recent_2026_11_19_to_11_25,roas_multiplier,log_contribution,caution
+CPM (más caro),19.3,23.56,0.819,-0.1997,"proxy descriptivo, no causal; cohortes no conciliadas"
+CTR de enlace,4.53,4.18,0.923,-0.0801,"proxy descriptivo, no causal; cohortes no conciliadas"
+visitas/clic Meta,1.30526,1.3037,0.999,-0.001,"proxy descriptivo, no causal; cohortes no conciliadas"
+visita→clic checkout,0.09032,0.06818,0.755,-0.281,"proxy descriptivo, no causal; cohortes no conciliadas"
+clic checkout→aprobación no conciliada,0.32143,0.16667,0.519,-0.6559,"proxy descriptivo, no causal; cohortes no conciliadas"
+precio nominal,18,22,1.2222,0.2007,"proxy descriptivo, no causal; cohortes no conciliadas"

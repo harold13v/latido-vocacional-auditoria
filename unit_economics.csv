@@ -1,0 +1,8 @@
+metric,value,unit,period,n,status,source
+principal_nominal_pre_11nov,18,USD,2026-10-13..2026-11-10,1 configuration,not transaction verified,production.json backup
+principal_nominal_from_11nov,22,USD,2026-11-11..2026-11-25,1 configuration,not transaction verified,production.json
+gross_real,,USD,2026-10-13..2026-11-25,78 events,unavailable,Hotmart webhook no amount
+net_real,,USD,2026-10-13..2026-11-25,78 events,unavailable,Hotmart webhook no commission/tax
+backend_30d,,USD,2026-10-13..2026-11-25,61 candidate approvals,unavailable,no cross-product ledger
+break_even_cpa,N,USD/order,current,formula,requires net order N,N = Hotmart net/order
+roas2_cpa,N/2,USD/order,current,formula,requires net order N,N = Hotmart net/order

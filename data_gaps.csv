@@ -1,0 +1,9 @@
+section,missing,impact,needed
+0,Hotmart Developers credentials,No financial GET,production client_id/client_secret/Basic with sales access
+1,net amounts and offer history,No net ROAS/causal bridge,transaction export + offer audit log
+2,bump commissions/backend,No LTV or equilibrium CPA,cross-product sale ledger with amount/fee/status
+3,visit/ad ID match,No creative ROAS,ad ID and SCK in click and sale
+4,browser and minute-4/Vturb,No browser/pitch retention analysis,consented RUM and VTurb analytics export
+5,checkout states and abandonment,No recovery funnel,sales history all statuses + cart abandonment webhook
+6,buyer profession match/open answers,No avatar buyer conversion or five qualitative patterns,SCK profession + consented postpurchase survey
+7,verified net ROAS alert target,Cannot automate financial alerts safely,daily Hotmart net reconciliation

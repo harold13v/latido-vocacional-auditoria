@@ -1,0 +1,14 @@
+source,access,range_bogota,location,scope_or_gap
+Meta Marketing API,OK lectura,2026-10-13..2026-11-25,Fuente interna verificada; ruta omitida en versión pública,ads_read; SYSTEM_USER; expires_at=0; insights y activities GET OK
+Hotmart webhook LV,OK parcial,2026-10-13..2026-11-25,Fuente interna verificada; ruta omitida en versión pública,78 eventos; payload reducido; sin importes/comisiones/checkout
+Hotmart Developers API,sin credencial,—,Fuente interna verificada; ruta omitida en versión pública,GET historial no ejecutable
+VTurb Analytics,sin acceso,—,Fuente interna verificada; ruta omitida en versión pública,retención/min4 no medible
+GA4,sin acceso,—,Fuente interna verificada; ruta omitida en versión pública,no propiedad/API/export verificados
+Hotjar,sin acceso,—,Fuente interna verificada; ruta omitida en versión pública,no sesiones/heatmaps verificables
+ActiveCampaign,parcial no LV,—,Fuente interna verificada; ruta omitida en versión pública,"panel FAM27 usa AC, sin cohorte LV vinculable"
+n8n credentials,OK metadatos,2026-11-26,Fuente interna verificada; ruta omitida en versión pública,7 credenciales; ninguna Hotmart/Meta LV
+SQLite LV producción,OK lectura,2026-10-12..2026-11-26,Fuente interna verificada; ruta omitida en versión pública,intentos/contactos; landing_funnel 2026-10-26..2026-11-25
+Visitas y profesiones JSONL,OK parcial,2026-10-25..2026-11-25,Fuente interna verificada; ruta omitida en versión pública,"sin UA/navegador, IP ni UTM por evento; algunos visitantes sin ID por GPC"
+Panel FAM27 LV,OK parcial,2026-11-16..2026-11-23,Fuente interna verificada; ruta omitida en versión pública,"caché sólo CBO, reemplazada por extracción Meta directa"
+Página/releases LV,OK lectura,2026-10-12..2026-11-24,Fuente interna verificada; ruta omitida en versión pública,releases locales; git sólo snapshot reciente
+ClickUp tarea avatar,sin acceso,—,Fuente interna verificada; ruta omitida en versión pública,se usa texto del encargo
